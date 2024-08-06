@@ -4,7 +4,6 @@
 <ul>
 <li>[[Project Structure|Project-Structure]]</li>
 <li>[[Environment Variables and git secret|Environment-Variables-and-git-secret]]</li>
-<li>[[Getting to and Maintaining the Development and Production Servers|Getting-to and-Maintaining-the-Development-and-Production-Servers]]</li>
 </ul>
 </details>
 
