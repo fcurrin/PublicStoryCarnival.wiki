@@ -226,7 +226,7 @@ In scripts/ChattyKathy.js, there is a post request made to `/polly`. In app.js, 
 
 Each team member can create their own dashboard with analyses based on the Athena datasets (e.g., with log data).
 
-Information on how the Quicksight dashboard is configured and the steps to get data from DynamoDB to Quicksight can be found on the Wiki page: [Dashboard Configuration and Data Storage](Implemented-Features/Dashboard-Configuration-and-Data-Storage). 
+Information on how the Quicksight dashboard is configured and the steps to get data from DynamoDB to Quicksight can be found on the Wiki page: [[Dashboard Configuration and Data Storage|Dashboard-Configuration-and-Data-Storage]]. 
 
 ## S3
 
