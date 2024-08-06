@@ -10,9 +10,7 @@
 <details><summary><b>Resources</b></summary>
 <ul>
 <li>[[AWS Features and their StoryCarnival Usage|AWS-Features-and-their-StoryCarnival-Usage]]</li>
-<li>[[Git Resources|Git-Resources]]</li>
 <li>[[Intro to ejs|Intro-to-ejs]]</li>
-<li>[[Local AWS DynamoDB|Local-AWS-DynamoDB]]</li>
 <li>[[References|References]]</li>
 </ul>
 </details>
