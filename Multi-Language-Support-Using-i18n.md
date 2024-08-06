@@ -28,7 +28,7 @@ i18n.expressBind(app, {
 * Both dictionaries have the exact same keys and different values. The language selected by the user dictates what dictionary to use to look up values.
 * The majority of keys are english words or phrases written in full, and in en.js if the key is a word or phrase the value is the same as the key. In es.js, the value is the exact Spanish translation of the key.
 ### Special Cases of Key/Value Pairs:
-1. Certain variables, file paths, and query strings are used as key/value pairs in both dictionaries (see the [section on premade stories](https://research-git.uiowa.edu/story-carnival/story-carnival-app/-/wikis/Multi-Language-Support-Using-i18n#for-premade-audioslides) for an example). 
+1. Certain variables, file paths, and query strings are used as key/value pairs in both dictionaries (see the [[section on premade stories|Multi-Language-Support-Using-i18n#for-premade-audioslides] for an example). 
 2. Certain phrases or paragraphs had their keys condensed into a string that matched its use (e.g., story descriptions found on the home page had keys condensed into "IntroDescript" or "BirthdayDescript"). This was done to improve the readability of the code.
 * Adding translations:
 ```
