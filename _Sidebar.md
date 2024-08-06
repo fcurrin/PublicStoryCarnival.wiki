@@ -2,7 +2,7 @@
 
 <details><summary><b>Overview</b></summary>
 <ul>
-<li>[Project Structure](Overview/Project-Structure)</li>
+<li>[Project Structure](Overview/Project-Structure)[Project Structure](Overview/Project-Structure)</li>
 <li>[Environment Variables and git secret](Overview/Environment-Variables-and-git-secret)</li>
 <li>[Getting to and Maintaining the Development and Production Servers](Overview/Getting-to and-Maintaining-the-Development-and-Production-Servers)</li>
 </ul>
